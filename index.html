@@ -72,6 +72,16 @@
         .status a { text-decoration: none; font-weight: 700; color: var(--text-light-bg); transition: color 0.2s; }
         .status a:hover { color: var(--accent); }
 
+        /* --- УСЛУГИ (ПОДНАВИГАЦИЯ ПО ТЕХНИКЕ) --- */
+        .services-bar { background: var(--navy); border-bottom: 1px solid var(--border-navy); padding: 14px 0; overflow-x: auto; }
+        .services-bar .container { display: flex; gap: 10px; }
+        .services-bar a {
+            flex-shrink: 0; display: inline-flex; align-items: center; gap: 8px; padding: 9px 18px; border-radius: 30px;
+            font-size: 0.85rem; font-weight: 600; text-decoration: none; color: var(--muted-navy); border: 1px solid var(--border-navy); transition: all 0.2s;
+        }
+        .services-bar a:hover { color: #fff; border-color: var(--accent); }
+        .services-bar a.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+
         /* --- HERO --- */
         .hero-section { background: radial-gradient(circle at 15% 20%, var(--navy-light), var(--navy) 60%); color: #fff; padding: 90px 0 70px 0; position: relative; overflow: hidden; }
         .hero-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 50px; align-items: center; }
@@ -268,10 +278,10 @@
 
     <!-- ШАПКА -->
     <nav class="container">
-        <div class="logo">
+        <a href="index.html" class="logo">
             <span class="logo-badge">❄</span>
             РемБыт 86
-        </div>
+        </a>
         <div class="nav-links">
             <a href="#problems">Неисправности</a>
             <a href="#prices">Цены</a>
@@ -283,6 +293,17 @@
             <a href="tel:+79092072311" onclick="if(typeof ym==='function'){ym(111459820,'reachGoal','call_click')}">+7 (909) 207-23-11</a>
         </div>
     </nav>
+
+    <!-- ПОДНАВИГАЦИЯ ПО ТЕХНИКЕ -->
+    <div class="services-bar">
+        <div class="container">
+            <a href="index.html" class="active">Холодильники</a>
+            <a href="remont-stiralnyh-mashin.html">Стиральные машины</a>
+            <a href="remont-varochnyh-paneley.html">Варочные панели</a>
+            <a href="remont-posudomoek.html">Посудомойки</a>
+            <a href="remont-televizorov.html">Телевизоры</a>
+        </div>
+    </div>
 
     <!-- HERO -->
     <header class="hero-section">
@@ -665,6 +686,13 @@
             <div class="footer-logo">РемБыт 86</div>
             <p>Ремонт холодильников и морозильных камер на дому в Сургуте.</p>
             <p>Гарантия на выполненную работу — до 1 года.</p>
+            <div style="display: flex; justify-content: center; gap: 18px; flex-wrap: wrap; margin-top: 16px;">
+                <a href="index.html" style="font-size: 0.82rem; color: var(--muted-light); text-decoration: underline;">Холодильники</a>
+                <a href="remont-stiralnyh-mashin.html" style="font-size: 0.82rem; color: var(--muted-light); text-decoration: underline;">Стиральные машины</a>
+                <a href="remont-varochnyh-paneley.html" style="font-size: 0.82rem; color: var(--muted-light); text-decoration: underline;">Варочные панели</a>
+                <a href="remont-posudomoek.html" style="font-size: 0.82rem; color: var(--muted-light); text-decoration: underline;">Посудомойки</a>
+                <a href="remont-televizorov.html" style="font-size: 0.82rem; color: var(--muted-light); text-decoration: underline;">Телевизоры</a>
+            </div>
             <p style="margin-top: 20px; font-size: 0.75rem; opacity: 0.7;">© 2026 Все права защищены.</p>
             <div style="text-align: center; margin-top: 20px;">
                 <a href="policy.html" style="color: var(--muted-light); font-size: 12px; text-decoration: underline;">Пользовательское соглашение и политика обработки персональных данных</a>
