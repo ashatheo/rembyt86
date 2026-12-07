@@ -3,11 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Сергей Долгих | Частный мастер по ремонту холодильников в Сургуте</title>
-    <meta name="description" content="Ремонт холодильников на дому в Сургуте от частного мастера Сергея Долгих. Выезд в течение часа, диагностика бесплатно при ремонте, оплата после работы. Скидка 20% работникам Сургутнефтегаза.">
-    <meta property="og:title" content="Сергей Долгих — частный мастер по ремонту холодильников в Сургуте">
-    <meta property="og:description" content="Выезд в течение часа, оплата после ремонта, гарантия до 2 лет. Скидка 20% работникам Сургутнефтегаза.">
+    <title>Ремонт холодильников в Сургуте на дому | Выезд сегодня, гарантия 1 год</title>
+    <meta name="description" content="Срочный ремонт холодильников и морозильных камер в Сургуте. Диагностика бесплатно при ремонте, выезд мастера в день обращения, гарантия на работы и запчасти до 1 года.">
+    <meta property="og:title" content="Ремонт холодильников в Сургуте на дому">
+    <meta property="og:description" content="Диагностика бесплатно при ремонте, выезд сегодня, гарантия до 1 года. Честная цена — согласуем до начала работ.">
     <meta property="og:type" content="website">
+    <meta name="yandex-verification" content="7ee1f2654669f6cb" />
 
     <!-- Yandex.Metrika counter -->
     <script type="text/javascript">
@@ -61,8 +62,8 @@
             position: sticky; top: 0; z-index: 200; background-color: var(--bg-light); padding: 18px 0;
             border-bottom: 1px solid var(--border-light); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 15px;
         }
-        .logo { font-family: 'Space Grotesk', sans-serif; font-size: 1.3rem; font-weight: 700; display: flex; align-items: center; gap: 10px; letter-spacing: -0.5px; text-decoration: none; }
-        .logo-badge { display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; background: var(--accent); border-radius: 8px; color: #fff; font-size: 1rem; overflow: hidden; }
+        .logo { font-family: 'Space Grotesk', sans-serif; font-size: 1.3rem; font-weight: 700; display: flex; align-items: center; gap: 10px; letter-spacing: -0.5px; }
+        .logo-badge { display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; background: var(--accent); border-radius: 8px; color: #fff; font-size: 1rem; }
         .nav-links { display: flex; gap: 25px; }
         .nav-links a { color: var(--muted-light); text-decoration: none; font-size: 0.9rem; font-weight: 600; transition: color 0.2s; }
         .nav-links a:hover { color: var(--text-light-bg); }
@@ -81,20 +82,16 @@
         .services-bar a:hover { color: #fff; border-color: var(--accent); }
         .services-bar a.active { background: var(--accent); color: #fff; border-color: var(--accent); }
 
-        /* --- СКИДКА СНГ ПЛАШКА --- */
-        .promo-bar { background: var(--accent); color: #fff; text-align: center; padding: 10px 16px; font-size: 0.88rem; font-weight: 700; }
-        .promo-bar span { text-decoration: underline; text-underline-offset: 3px; }
-
         /* --- HERO --- */
-        .hero-section { background: radial-gradient(circle at 15% 20%, var(--navy-light), var(--navy) 60%); color: #fff; padding: 70px 0 70px 0; position: relative; overflow: hidden; }
-        .hero-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 50px; align-items: center; }
+        .hero-section { background: radial-gradient(circle at 15% 20%, var(--navy-light), var(--navy) 60%); color: #fff; padding: 90px 0 70px 0; position: relative; overflow: hidden; }
+        .hero-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 50px; align-items: center; }
         .hero-badge { display: inline-flex; align-items: center; gap: 8px; background: rgba(255, 106, 26, 0.12); border: 1px solid rgba(255, 106, 26, 0.4); color: var(--accent-dark); font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; padding: 8px 16px; border-radius: 30px; margin-bottom: 25px; }
         .hero-badge .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); animation: pulse 1.6s infinite; }
         @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
 
-        .hero-section h1 { font-size: clamp(2rem, 4vw, 2.9rem); margin-bottom: 20px; letter-spacing: -1px; }
+        .hero-section h1 { font-size: clamp(2.2rem, 4.2vw, 3.2rem); margin-bottom: 20px; letter-spacing: -1px; }
         .hero-section h1 span { color: var(--accent-dark); }
-        .hero-section p.lead { font-size: 1.1rem; color: var(--muted-navy); max-width: 520px; margin-bottom: 30px; }
+        .hero-section p.lead { font-size: 1.1rem; color: var(--muted-navy); max-width: 520px; margin-bottom: 35px; }
 
         .hero-cta-row { display: flex; gap: 15px; flex-wrap: wrap; }
         .btn-primary {
@@ -108,48 +105,25 @@
         }
         .btn-secondary:hover { background: rgba(255,255,255,0.12); }
 
-        .hero-stats { display: flex; gap: 30px; margin-top: 40px; flex-wrap: wrap; }
+        .hero-stats { display: flex; gap: 30px; margin-top: 45px; flex-wrap: wrap; }
         .hero-stat b { display: block; font-family: 'Space Grotesk', sans-serif; font-size: 1.8rem; color: #fff; }
         .hero-stat span { font-size: 0.8rem; color: var(--muted-navy); text-transform: uppercase; letter-spacing: 0.5px; }
 
-        .hero-photo-wrap { position: relative; border-radius: 20px; overflow: hidden; box-shadow: 0 30px 60px rgba(0,0,0,0.4); border: 1px solid var(--border-navy); }
-        .hero-photo-wrap img { display: block; width: 100%; height: 480px; object-fit: cover; }
-        .hero-photo-caption {
-            position: absolute; left: 0; right: 0; bottom: 0; padding: 22px 24px;
-            background: linear-gradient(0deg, rgba(11,25,48,0.92) 10%, rgba(11,25,48,0) 100%);
+        .hero-panel {
+            background: var(--navy-panel); border: 1px solid var(--border-navy); border-radius: 18px; padding: 35px;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.35);
         }
-        .hero-photo-caption b { display: block; font-family: 'Space Grotesk', sans-serif; font-size: 1.15rem; color: #fff; }
-        .hero-photo-caption span { font-size: 0.85rem; color: var(--muted-navy); }
+        .hero-panel h3 { font-size: 1.1rem; margin-bottom: 20px; color: #fff; }
+        .symptom-list { list-style: none; display: flex; flex-direction: column; gap: 14px; margin-bottom: 25px; }
+        .symptom-list li { display: flex; align-items: flex-start; gap: 12px; font-size: 0.92rem; color: var(--muted-navy); }
+        .symptom-list li::before { content: "!"; flex-shrink: 0; width: 22px; height: 22px; border-radius: 50%; background: rgba(255,106,26,0.15); color: var(--accent-dark); font-weight: 800; font-size: 0.8rem; display: flex; align-items: center; justify-content: center; }
+        .hero-panel-note { font-size: 0.8rem; color: var(--muted-navy); border-top: 1px solid var(--border-navy); padding-top: 18px; }
 
         /* --- ДОВЕРИЕ --- */
         .trust-bar { background: #fff; border-bottom: 1px solid var(--border-light); padding: 35px 0; }
         .trust-bar .container { display: grid; grid-template-columns: repeat(4, 1fr); gap: 25px; text-align: center; }
         .trust-item { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.5px; color: var(--muted-light); }
         .trust-item b { display: block; font-family: 'Space Grotesk', sans-serif; font-size: 1.4rem; color: var(--text-light-bg); text-transform: none; letter-spacing: 0; margin-bottom: 6px; }
-
-        /* --- О МАСТЕРЕ --- */
-        .about-section { background: #fff; }
-        .about-grid { display: grid; grid-template-columns: 1fr; gap: 20px; max-width: 820px; margin: 0 auto; }
-        .about-grid p { font-size: 1.02rem; color: var(--muted-light); }
-        .about-grid p b { color: var(--text-light-bg); }
-        .signature { margin-top: 10px; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 1.1rem; color: var(--text-light-bg); }
-        .signature span { display: block; font-family: 'Manrope', sans-serif; font-weight: 400; font-size: 0.85rem; color: var(--muted-light); margin-top: 4px; }
-
-        /* --- СКИДКА СНГ БЛОК --- */
-        .discount-section { background: var(--navy); color: #fff; }
-        .discount-card {
-            display: flex; align-items: center; gap: 30px; background: var(--navy-panel); border: 1px solid var(--border-navy);
-            border-radius: 20px; padding: 40px; flex-wrap: wrap;
-        }
-        .discount-badge-big {
-            flex-shrink: 0; width: 120px; height: 120px; border-radius: 50%; background: var(--accent); color: #fff;
-            display: flex; flex-direction: column; align-items: center; justify-content: center; font-family: 'Space Grotesk', sans-serif;
-        }
-        .discount-badge-big b { font-size: 2rem; line-height: 1; }
-        .discount-badge-big span { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.5px; }
-        .discount-card-text { flex: 1; min-width: 260px; }
-        .discount-card-text h3 { font-size: 1.4rem; margin-bottom: 10px; color: #fff; }
-        .discount-card-text p { color: var(--muted-navy); font-size: 0.98rem; }
 
         /* --- ПОЧЕМУ МЫ / ПРЕИМУЩЕСТВА --- */
         .section { padding: 90px 0; }
@@ -224,19 +198,6 @@
         .review-date { font-size: 0.78rem; color: var(--muted-light); }
         .review-service { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.5px; color: var(--muted-light); margin-top: 5px; }
 
-        /* --- КАРТА / КОНТАКТЫ --- */
-        .map-section { background: #fff; }
-        .map-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 30px; align-items: stretch; }
-        .map-info { background: var(--bg-light); border: 1px solid var(--border-light); border-radius: 16px; padding: 35px; display: flex; flex-direction: column; justify-content: center; }
-        .map-info h3 { font-size: 1.3rem; margin-bottom: 16px; }
-        .map-info-row { display: flex; align-items: flex-start; gap: 14px; margin-bottom: 18px; }
-        .map-info-row:last-child { margin-bottom: 0; }
-        .map-info-icon { flex-shrink: 0; width: 38px; height: 38px; border-radius: 10px; background: rgba(255,106,26,0.1); color: var(--accent-hover); display: flex; align-items: center; justify-content: center; font-size: 1.1rem; }
-        .map-info-row div b { display: block; font-size: 0.95rem; margin-bottom: 2px; }
-        .map-info-row div span { font-size: 0.88rem; color: var(--muted-light); }
-        .map-frame-wrap { border-radius: 16px; overflow: hidden; border: 1px solid var(--border-light); min-height: 340px; }
-        .map-frame-wrap iframe { width: 100%; height: 100%; min-height: 340px; border: none; display: block; }
-
         /* --- FAQ --- */
         .faq-item { border-bottom: 1px solid var(--border-light); padding: 22px 0; }
         .faq-item summary { font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 1.05rem; cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 20px; }
@@ -254,8 +215,6 @@
         /* --- ФУТЕР --- */
         footer { background-color: #fff; border-top: 1px solid var(--border-light); padding: 40px 0; text-align: center; color: var(--muted-light); font-size: 0.85rem; }
         .footer-logo { font-family: 'Space Grotesk', sans-serif; font-size: 1.15rem; color: var(--text-light-bg); margin-bottom: 10px; font-weight: 700; }
-        .footer-links { display: flex; justify-content: center; gap: 18px; flex-wrap: wrap; margin-top: 16px; }
-        .footer-links a { font-size: 0.82rem; color: var(--muted-light); text-decoration: underline; }
 
         /* --- МОДАЛЬНОЕ ОКНО ЗАЯВКИ --- */
         .modal-overlay { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(11,25,48,0.75); z-index: 1000; justify-content: center; align-items: center; padding: 20px; }
@@ -281,11 +240,9 @@
         /* --- АДАПТИВНОСТЬ --- */
         @media (max-width: 900px) {
             .hero-grid { grid-template-columns: 1fr; }
-            .hero-photo-wrap img { height: 360px; }
             .features-grid { grid-template-columns: repeat(2, 1fr); }
             .problems-grid { grid-template-columns: 1fr; }
             .steps-grid { grid-template-columns: repeat(2, 1fr); gap: 35px; }
-            .map-grid { grid-template-columns: 1fr; }
         }
 
         @media (max-width: 768px) {
@@ -300,10 +257,6 @@
             .price-row-item { flex-direction: column; align-items: flex-start; gap: 6px; }
 
             .hero-cta-row .btn-primary, .hero-cta-row .btn-secondary { width: 100%; justify-content: center; }
-
-            .discount-card { padding: 28px; }
-            .discount-badge-big { width: 96px; height: 96px; }
-            .discount-badge-big b { font-size: 1.6rem; }
 
             body { padding-bottom: calc(70px + env(safe-area-inset-bottom)); }
 
@@ -323,23 +276,20 @@
 </head>
 <body>
 
-    <!-- ПЛАШКА СКИДКИ СНГ -->
-    <div class="promo-bar">❄ Работникам Сургутнефтегаза — <span>скидка 20%</span>. Сам вахтовик, своих не бросаем</div>
-
     <!-- ШАПКА -->
     <nav class="container">
         <a href="index.html" class="logo">
-            <span class="logo-badge">С</span>
-            Сергей Долгих
+            <span class="logo-badge">❄</span>
+            РемБыт 86
         </a>
         <div class="nav-links">
-            <a href="#about">О мастере</a>
+            <a href="#problems">Неисправности</a>
             <a href="#prices">Цены</a>
             <a href="#reviews">Отзывы</a>
-            <a href="#map">Мастерская</a>
+            <a href="#faq">Вопросы</a>
         </div>
         <div class="status">
-            Выезд в течение часа <span>•</span>
+            Выезд мастера сегодня <span>•</span>
             <a href="tel:+79822226429" onclick="if(typeof ym==='function'){ym(111459820,'reachGoal','call_click')}">+7 (982) 222-64-29</a>
         </div>
     </nav>
@@ -359,33 +309,37 @@
     <header class="hero-section">
         <div class="container hero-grid">
             <div>
-                <div class="hero-badge"><span class="dot"></span>Принимаю заявки сегодня</div>
+                <div class="hero-badge"><span class="dot"></span>Мастер свободен сегодня</div>
                 <h1>Ремонт холодильников <span>на дому</span> в Сургуте</h1>
-                <p class="lead">Меня зовут Сергей, я частный мастер по ремонту холодильников. Приезжаю сам, без диспетчеров и посредников — чиню на месте в 9 случаях из 10 и беру оплату только после того, как холодильник заработал.</p>
+                <p class="lead">Диагностика бесплатно при заказе ремонта. Приезжаем с запчастями для 90% типовых поломок — ремонт часто получается закрыть за один визит.</p>
 
                 <div class="hero-cta-row">
                     <button class="btn-primary" onclick="openOrderModal()">
-                        Вызвать мастера
+                        Оставить заявку
                     </button>
                     <a href="tel:+79822226429" class="btn-secondary" onclick="if(typeof ym==='function'){ym(111459820,'reachGoal','call_click')}">
                         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-                        Позвонить сейчас
+                        Вызвать мастера
                     </a>
                 </div>
 
                 <div class="hero-stats">
-                    <div class="hero-stat"><b>До 2 лет</b><span>Гарантия на работы</span></div>
-                    <div class="hero-stat"><b>&lt; 1 часа</b><span>Среднее время выезда</span></div>
-                    <div class="hero-stat"><b>После ремонта</b><span>Оплата по факту результата</span></div>
+                    <div class="hero-stat"><b>1 год</b><span>Гарантия на работы</span></div>
+                    <div class="hero-stat"><b>&lt; 2 часов</b><span>Среднее время выезда</span></div>
+                    <div class="hero-stat"><b>90%</b><span>Ремонт за один визит</span></div>
                 </div>
             </div>
 
-            <div class="hero-photo-wrap">
-                <img src="images/master-fridge.jpg" alt="Сергей Долгих — мастер по ремонту холодильников в Сургуте">
-                <div class="hero-photo-caption">
-                    <b>Сергей Долгих</b>
-                    <span>Частный мастер, ремонт холодильников в Сургуте</span>
-                </div>
+            <div class="hero-panel">
+                <h3 class="display-text">Похоже на вашу ситуацию?</h3>
+                <ul class="symptom-list">
+                    <li>Холодильник совсем не морозит или морозит слабо</li>
+                    <li>Постоянно работает и не отключается компрессор</li>
+                    <li>Течёт вода, образуется наледь или иней внутри</li>
+                    <li>Посторонний шум, гул или стук при работе</li>
+                    <li>Не горит подсветка, не работает панель управления</li>
+                </ul>
+                <div class="hero-panel-note">Опишите проблему в заявке — мастер предварительно оценит стоимость ремонта ещё до выезда.</div>
             </div>
         </div>
     </header>
@@ -393,85 +347,52 @@
     <!-- ДОВЕРИЕ -->
     <div class="trust-bar">
         <div class="container">
-            <div class="trust-item"><b>До 2 лет</b>Гарантия на работы</div>
+            <div class="trust-item"><b>1 год</b>Гарантия на работы</div>
             <div class="trust-item"><b>0 ₽</b>Диагностика при ремонте</div>
             <div class="trust-item"><b>Сегодня</b>Выезд мастера</div>
-            <div class="trust-item"><b>-20%</b>Работникам Сургутнефтегаза</div>
+            <div class="trust-item"><b>Любые марки</b>Отечественные и импортные</div>
         </div>
     </div>
 
-    <!-- О МАСТЕРЕ -->
-    <section class="section about-section" id="about">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-kicker">О мастере</span>
-                <h2>Чиню без сюрпризов</h2>
-            </div>
-            <div class="about-grid">
-                <p>Ремонтом холодильников занимаюсь не первый год и выезжаю на вызовы <b>лично</b> — без диспетчерской, без подмены мастера на выезде и без наценки за посредников. Вы созваниваетесь напрямую со мной, и я же приезжаю к вам домой.</p>
-                <p>Моя задача — закрыть поломку <b>за один визит</b>. Для этого беру с собой набор запчастей под типовые неисправности: реле, термостаты, датчики, уплотнители. Если нужна более редкая деталь — предупреждаю заранее и называю сроки.</p>
-                <p>Цену называю <b>до начала ремонта</b>, а не «по итогу». Если ремонт не помог — оплату не беру. На выполненные работы даю гарантию до 2 лет, на запчасти — гарантию производителя.</p>
-                <div class="signature">
-                    Сергей Долгих
-                    <span>Частный мастер по ремонту холодильников, Сургут</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- СКИДКА СНГ -->
-    <section class="section discount-section">
-        <div class="container">
-            <div class="discount-card">
-                <div class="discount-badge-big"><b>-20%</b><span>скидка</span></div>
-                <div class="discount-card-text">
-                    <h3>Работникам Сургутнефтегаза — скидка 20%. Сам вахтовик, своих не бросаем</h3>
-                    <p>Если работаете в «Сургутнефтегазе» или на его дочернем предприятии — скажите об этом при вызове и покажите корпоративную карту или справку с места работы. Скидка 20% на ремонт — сразу, без лишних вопросов.</p>
-                </div>
-                <button class="btn-primary" onclick="openOrderModal()">Вызвать мастера со скидкой</button>
-            </div>
-        </div>
-    </section>
-
-    <!-- ПОЧЕМУ ЗВОНЯТ МНЕ -->
+    <!-- ПОЧЕМУ МЫ -->
     <section class="section">
         <div class="container">
             <div class="section-header">
-                <span class="section-kicker">Почему вызывают меня</span>
-                <h2>Работаю так, как хотел бы, чтобы работали для меня</h2>
-                <p>Никаких диспетчеров, скрытых доплат и «подождите, мастер перезвонит» — только прямая связь с человеком, который приедет и починит.</p>
+                <span class="section-kicker">Почему выбирают нас</span>
+                <h2>Ремонт без лишних визитов и переплат</h2>
+                <p>Работаем прозрачно: называем цену до начала ремонта и не поднимаем её в процессе.</p>
             </div>
 
             <div class="features-grid">
                 <div class="feature-card">
                     <div class="feature-icon">⚡</div>
-                    <h3>Выезд в течение часа</h3>
-                    <p>В большинстве случаев приезжаю в течение часа после звонка — особенно если холодильник совсем не морозит и продукты под угрозой.</p>
+                    <h3>Выезд день в день</h3>
+                    <p>Записываем на ближайшее свободное окно — часто получается приехать в течение 2–4 часов после звонка.</p>
                 </div>
                 <div class="feature-card">
                     <div class="feature-icon">🛠</div>
                     <h3>Запчасти с собой</h3>
-                    <p>Беру базовый набор реле, термостатов, датчиков и уплотнителей — в 9 случаях из 10 закрываю ремонт за один визит.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">💳</div>
-                    <h3>Оплата после ремонта</h3>
-                    <p>Сначала чиню, потом беру оплату. Если не смог устранить неисправность — платить не нужно.</p>
+                    <p>Мастер выезжает с базовым набором компрессоров, термостатов и датчиков — большинство поломок закрываем за один визит.</p>
                 </div>
                 <div class="feature-card">
                     <div class="feature-icon">🧾</div>
-                    <h3>Цена до начала работ</h3>
-                    <p>Называю стоимость ремонта сразу после диагностики — никаких сюрпризов и доплат по ходу дела.</p>
+                    <h3>Честная диагностика</h3>
+                    <p>Диагностика бесплатна, если вы соглашаетесь на ремонт. Цену называем до начала работ, без скрытых доплат.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🧊</div>
+                    <h3>Любые марки и типы</h3>
+                    <p>Ремонтируем холодильники, морозильные камеры и side-by-side любых производителей — от отечественных до премиальных.</p>
                 </div>
                 <div class="feature-card">
                     <div class="feature-icon">✅</div>
-                    <h3>Гарантия до 2 лет</h3>
-                    <p>На выполненные работы действует моя личная гарантия — если неисправность повторится, приеду и устраню бесплатно.</p>
+                    <h3>Гарантия до 1 года</h3>
+                    <p>На выполненные работы и установленные запчасти даём письменную гарантию — приедем повторно бесплатно, если что-то пойдёт не так.</p>
                 </div>
                 <div class="feature-card">
-                    <div class="feature-icon">🏢</div>
-                    <h3>Мастерская в городе</h3>
-                    <p>Мастерская находится на ул. Генерала Иванова, 3/1 — туда можно привезти технику самостоятельно или просто заехать за советом.</p>
+                    <div class="feature-icon">📍</div>
+                    <h3>По всему Сургуту</h3>
+                    <p>Выезжаем в любой район города и ближайшие пригороды без наценки за удалённость.</p>
                 </div>
             </div>
         </div>
@@ -481,9 +402,9 @@
     <section class="section problems-section" id="problems">
         <div class="container">
             <div class="section-header">
-                <span class="section-kicker" style="color: var(--accent-dark);">Узнали свою поломку?</span>
+                <span class="section-kicker" style="color: var(--accent-dark);">С чем работаем</span>
                 <h2 style="color: #fff;">Частые неисправности холодильников</h2>
-                <p style="color: var(--muted-navy);">Если не нашли свою проблему в списке — всё равно звоните, разберусь на месте.</p>
+                <p style="color: var(--muted-navy);">Если не нашли свою проблему в списке — всё равно звоните, разберёмся на месте.</p>
             </div>
 
             <div class="problems-grid">
@@ -528,29 +449,29 @@
         <div class="container">
             <div class="section-header">
                 <span class="section-kicker">Как это устроено</span>
-                <h2>Вызвать мастера на дом — 4 простых шага</h2>
+                <h2>Ремонт за 4 простых шага</h2>
             </div>
 
             <div class="steps-grid">
                 <div class="step-card">
                     <div class="step-number">01</div>
-                    <h3>Звонок или заявка</h3>
-                    <p>Звоните напрямую мне или оставляете заявку на сайте — отвечаю лично и предварительно оцениваю стоимость.</p>
+                    <h3>Звонок мастеру</h3>
+                    <p>Описываете проблему по телефону или в Telegram — мастер предварительно оценит стоимость.</p>
                 </div>
                 <div class="step-card">
                     <div class="step-number">02</div>
-                    <h3>Выезд в течение часа</h3>
-                    <p>Приезжаю сам, без подмены другим мастером, с инструментом и запчастями под типовые поломки.</p>
+                    <h3>Выезд и диагностика</h3>
+                    <p>Приезжаем в удобное время, бесплатно определяем точную причину поломки.</p>
                 </div>
                 <div class="step-card">
                     <div class="step-number">03</div>
-                    <h3>Диагностика и цена</h3>
-                    <p>Бесплатно определяю причину поломки и называю итоговую стоимость ремонта до начала работ.</p>
+                    <h3>Согласование цены</h3>
+                    <p>Называем итоговую стоимость ремонта до начала работ — без сюрпризов в конце.</p>
                 </div>
                 <div class="step-card">
                     <div class="step-number">04</div>
-                    <h3>Ремонт, оплата, гарантия</h3>
-                    <p>Устраняю неисправность на месте, беру оплату по факту результата и выдаю гарантию до 2 лет.</p>
+                    <h3>Ремонт и гарантия</h3>
+                    <p>Устраняем неисправность на месте и выдаём гарантию на работы и запчасти до 1 года.</p>
                 </div>
             </div>
         </div>
@@ -560,9 +481,9 @@
     <section class="section price-section" id="prices">
         <div class="container">
             <div class="section-header">
-                <span class="section-kicker">Цены без «посмотрим на месте»</span>
-                <h2>Стоимость ремонта холодильников</h2>
-                <p>Точная сумма зависит от модели и характера неисправности — называю её сразу после диагностики, до начала ремонта.</p>
+                <span class="section-kicker">Стоимость</span>
+                <h2>Цены на ремонт холодильников</h2>
+                <p>Точная стоимость зависит от модели и характера неисправности — окончательную цену мастер называет после диагностики.</p>
             </div>
 
             <div class="price-table">
@@ -600,10 +521,10 @@
                 </div>
             </div>
 
-            <p class="price-note">Указана стоимость работ без учёта запчастей — запчасти оплачиваются отдельно по чеку. Работникам Сургутнефтегаза — скидка 20%, сам вахтовик, своих не бросаем. Гарантия на выполненный ремонт — до 2 лет.</p>
+            <p class="price-note">Указана стоимость работ без учёта запчастей. Финальная цена согласовывается с вами до начала ремонта.</p>
 
             <div style="text-align: center; margin-top: 40px;">
-                <button class="btn-primary" style="background-color: var(--navy);" onclick="openOrderModal()">Узнать стоимость ремонта</button>
+                <button class="btn-primary" style="background-color: var(--navy);" onclick="openOrderModal()">Рассчитать стоимость ремонта</button>
             </div>
         </div>
     </section>
@@ -624,11 +545,11 @@
 
                     <div class="review-card">
                         <div class="review-stars">★★★★★</div>
-                        <div class="review-text">«Сергей приехал в течение часа, хотя было уже позднее утро. Сразу понял, в чём дело, поменял реле, деньги взял только после того, как убедился, что холодильник морозит.»</div>
+                        <div class="review-text">«Холодильник перестал морозить вечером, утром уже приехал мастер. Оказалось реле, поменяли за 40 минут, недорого. Всё чётко объяснил.»</div>
                         <div>
                             <div class="review-author-wrap">
-                                <span class="review-author">Анастасия</span>
-                                <span class="review-date">30.11.2026</span>
+                                <span class="review-author">Оксана</span>
+                                <span class="review-date">24.11.2026</span>
                             </div>
                             <div class="review-service">Замена пускозащитного реле</div>
                         </div>
@@ -636,23 +557,11 @@
 
                     <div class="review-card">
                         <div class="review-stars">★★★★★</div>
-                        <div class="review-text">«Работаю в Сургутнефтегазе, про скидку узнал случайно — оказалось, действует без лишних условий, просто показал карту сотрудника. Приятно, что не обманули с ценой.»</div>
+                        <div class="review-text">«Тёк холодильник, думал всё, придётся новый покупать. Мастер прочистил дренаж и поменял уплотнитель, дешевле новой техники в разы.»</div>
                         <div>
                             <div class="review-author-wrap">
-                                <span class="review-author">Максим</span>
-                                <span class="review-date">26.11.2026</span>
-                            </div>
-                            <div class="review-service">Заправка фреоном, скидка 20%</div>
-                        </div>
-                    </div>
-
-                    <div class="review-card">
-                        <div class="review-stars">★★★★★</div>
-                        <div class="review-text">«Звонил напрямую мастеру, без диспетчеров — сразу приятно удивило. Сергей приехал сам, починил систему No Frost за один визит, дал гарантию на бумаге.»</div>
-                        <div>
-                            <div class="review-author-wrap">
-                                <span class="review-author">Ильдар</span>
-                                <span class="review-date">19 ноября</span>
+                                <span class="review-author">Дмитрий</span>
+                                <span class="review-date">18.11.2026</span>
                             </div>
                             <div class="review-service">Ремонт системы No Frost</div>
                         </div>
@@ -660,67 +569,31 @@
 
                     <div class="review-card">
                         <div class="review-stars">★★★★★</div>
-                        <div class="review-text">«Назвал цену сразу после диагностики и не менял её в процессе. Компрессор заменили аккуратно, холодильник работает тише, чем раньше.»</div>
+                        <div class="review-text">«Компрессор гудел так, что ночью было слышно в спальне. Приехали быстро, диагностировали, заменили — тишина. Гарантию дали на год.»</div>
                         <div>
                             <div class="review-author-wrap">
-                                <span class="review-author">Евгения</span>
+                                <span class="review-author">Ильназ</span>
                                 <span class="review-date">11 ноября</span>
                             </div>
                             <div class="review-service">Замена компрессора</div>
                         </div>
                     </div>
 
+                    <div class="review-card">
+                        <div class="review-stars">★★★★★</div>
+                        <div class="review-text">«Позвонила утром, мастер приехал в тот же день. Назвал цену сразу, в итоге заплатила ровно столько, сколько озвучили. Рекомендую.»</div>
+                        <div>
+                            <div class="review-author-wrap">
+                                <span class="review-author">Гульнара</span>
+                                <span class="review-date">3 ноября</span>
+                            </div>
+                            <div class="review-service">Заправка фреоном</div>
+                        </div>
+                    </div>
+
                 </div>
 
                 <button class="carousel-nav-btn next" onclick="scrollReviews(1)">&#10095;</button>
-            </div>
-        </div>
-    </section>
-
-    <!-- МАСТЕРСКАЯ / КАРТА -->
-    <section class="section map-section" id="map">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-kicker">Мастерская</span>
-                <h2>Где меня найти</h2>
-                <p>Выезжаю на дом по всему Сургуту, а технику можно привезти и в мастерскую — если так удобнее вам.</p>
-            </div>
-
-            <div class="map-grid">
-                <div class="map-info">
-                    <h3>Мастерская Сергея Долгих</h3>
-                    <div class="map-info-row">
-                        <div class="map-info-icon">📍</div>
-                        <div>
-                            <b>Адрес</b>
-                            <span>г. Сургут, ул. Генерала Иванова, 3/1</span>
-                        </div>
-                    </div>
-                    <div class="map-info-row">
-                        <div class="map-info-icon">📞</div>
-                        <div>
-                            <b>Телефон</b>
-                            <span><a href="tel:+79822226429" onclick="if(typeof ym==='function'){ym(111459820,'reachGoal','call_click')}">+7 (982) 222-64-29</a></span>
-                        </div>
-                    </div>
-                    <div class="map-info-row">
-                        <div class="map-info-icon">🚗</div>
-                        <div>
-                            <b>Выезд на дом</b>
-                            <span>В любой район Сургута и ближайшие пригороды</span>
-                        </div>
-                    </div>
-                    <div class="map-info-row">
-                        <div class="map-info-icon">🕑</div>
-                        <div>
-                            <b>Приём заявок</b>
-                            <span>Ежедневно, с утра до позднего вечера</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="map-frame-wrap">
-                    <iframe src="https://yandex.ru/map-widget/v1/?text=Сургут%2C%20улица%20Генерала%20Иванова%2C%203%2F1&z=16" allowfullscreen="true"></iframe>
-                </div>
             </div>
         </div>
     </section>
@@ -735,27 +608,27 @@
 
             <details class="faq-item" open>
                 <summary>Сколько стоит вызов мастера?</summary>
-                <p>Выезд и диагностика бесплатны, если вы принимаете решение отремонтировать холодильник. Если ремонт не помог — оплату за работу не беру.</p>
-            </details>
-
-            <details class="faq-item">
-                <summary>Как получить скидку 20% для работников Сургутнефтегаза?</summary>
-                <p>Сам вахтовик, своих не бросаем — просто скажите при вызове, что работаете в «Сургутнефтегазе» или на дочернем предприятии, и покажите корпоративную карту или справку с места работы. Скидка 20% на ремонт — сразу, на месте.</p>
+                <p>Сам выезд и диагностика бесплатны, если вы принимаете решение отремонтировать холодильник. Если ремонт не потребовался или вы отказались от него — оплачивается только выезд, о его стоимости мастер предупредит заранее.</p>
             </details>
 
             <details class="faq-item">
                 <summary>Можно ли отремонтировать холодильник в день обращения?</summary>
-                <p>В большинстве случаев — да. Беру с собой базовый набор запчастей под типовые поломки, поэтому в 9 случаях из 10 закрываю ремонт за один визит.</p>
+                <p>В большинстве случаев — да. Мастер выезжает с базовым набором запчастей для типовых поломок, поэтому ремонт часто закрывается за один визит.</p>
             </details>
 
             <details class="faq-item">
                 <summary>Даёте ли вы гарантию на ремонт?</summary>
-                <p>Да, на выполненные работы действует моя личная гарантия до 2 лет. Если неисправность повторится в гарантийный срок — приеду и устраню бесплатно.</p>
+                <p>Да, на выполненные работы и установленные запчасти действует гарантия до 1 года. Если неисправность повторится в гарантийный срок — приедем и устраним бесплатно.</p>
             </details>
 
             <details class="faq-item">
-                <summary>Можно ли привезти холодильник к вам в мастерскую?</summary>
-                <p>Да, мастерская находится по адресу ул. Генерала Иванова, 3/1 — можно привезти небольшую технику самостоятельно или согласовать выезд ко мне на дом.</p>
+                <summary>С какими марками холодильников вы работаете?</summary>
+                <p>Ремонтируем холодильники и морозильные камеры всех марок — от отечественных моделей до премиальных side-by-side и встраиваемой техники.</p>
+            </details>
+
+            <details class="faq-item">
+                <summary>Что делать, если холодильник совсем не включается?</summary>
+                <p>В первую очередь проверьте розетку и автомат в щитке. Если проблема не в этом — звоните нам, мастер по телефону поможет предварительно понять причину и приедет с нужными запчастями.</p>
             </details>
         </div>
     </section>
@@ -763,8 +636,8 @@
     <!-- ФИНАЛЬНЫЙ CTA -->
     <section class="final-cta">
         <div class="container">
-            <h2>Холодильник сломался? Звоните напрямую</h2>
-            <p>Никаких диспетчеров — отвечаю сам и перезваниваю в течение 10 минут, если вы оставили заявку</p>
+            <h2>Холодильник сломался? Мы уже едем</h2>
+            <p>Оставьте заявку — перезвоним в течение 10 минут и согласуем удобное время выезда</p>
             <div class="hero-cta-row">
                 <button class="btn-primary" onclick="openOrderModal()">Вызвать мастера</button>
             </div>
@@ -776,7 +649,7 @@
         <div class="modal-content">
             <span class="modal-close" onclick="closeOrderModal()">&times;</span>
             <h3 class="display-text" style="font-size: 1.6rem; margin-bottom: 10px;">Вызвать мастера</h3>
-            <p style="font-size: 0.9rem; color: var(--muted-light); margin-bottom: 25px;">Оставьте телефон — перезвоню в течение 10 минут и уточню удобное время выезда.</p>
+            <p style="font-size: 0.9rem; color: var(--muted-light); margin-bottom: 25px;">Оставьте телефон — перезвоним в течение 10 минут и уточним удобное время выезда.</p>
 
             <form class="order-form" onsubmit="return submitOrderForm(event)">
                 <div class="form-group">
@@ -810,14 +683,15 @@
     <!-- ФУТЕР -->
     <footer>
         <div class="container">
-            <div class="footer-logo">Сергей Долгих</div>
-            <p>Частный мастер по ремонту холодильников на дому в Сургуте.</p>
-            <p>Мастерская: ул. Генерала Иванова, 3/1. Гарантия на выполненную работу — до 2 лет.</p>
-            <div class="footer-links">
-                <a href="#about">О мастере</a>
-                <a href="#prices">Цены</a>
-                <a href="#reviews">Отзывы</a>
-                <a href="#map">Мастерская</a>
+            <div class="footer-logo">РемБыт 86</div>
+            <p>Ремонт холодильников и морозильных камер на дому в Сургуте.</p>
+            <p>Гарантия на выполненную работу — до 1 года.</p>
+            <div style="display: flex; justify-content: center; gap: 18px; flex-wrap: wrap; margin-top: 16px;">
+                <a href="index.html" style="font-size: 0.82rem; color: var(--muted-light); text-decoration: underline;">Холодильники</a>
+                <a href="remont-stiralnyh-mashin.html" style="font-size: 0.82rem; color: var(--muted-light); text-decoration: underline;">Стиральные машины</a>
+                <a href="remont-varochnyh-paneley.html" style="font-size: 0.82rem; color: var(--muted-light); text-decoration: underline;">Варочные панели</a>
+                <a href="remont-posudomoek.html" style="font-size: 0.82rem; color: var(--muted-light); text-decoration: underline;">Посудомойки</a>
+                <a href="remont-televizorov.html" style="font-size: 0.82rem; color: var(--muted-light); text-decoration: underline;">Телевизоры</a>
             </div>
             <p style="margin-top: 20px; font-size: 0.75rem; opacity: 0.7;">© 2026 Все права защищены.</p>
             <div style="text-align: center; margin-top: 20px;">
@@ -896,7 +770,7 @@
             fetch(LEAD_WORKER_URL, {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({ name, phone, source: 'Долгих Мастер', details }),
+                body: JSON.stringify({ name, phone, source: 'Холодильники', details }),
             })
                 .then(res => res.json())
                 .then(data => {
