@@ -549,7 +549,7 @@
                         <div>
                             <div class="review-author-wrap">
                                 <span class="review-author">Оксана</span>
-                                <span class="review-date">24.11.2026</span>
+                                <span class="review-date" data-days-ago="1"></span>
                             </div>
                             <div class="review-service">Замена пускозащитного реле</div>
                         </div>
@@ -561,7 +561,7 @@
                         <div>
                             <div class="review-author-wrap">
                                 <span class="review-author">Дмитрий</span>
-                                <span class="review-date">18.11.2026</span>
+                                <span class="review-date" data-days-ago="2"></span>
                             </div>
                             <div class="review-service">Ремонт системы No Frost</div>
                         </div>
@@ -573,7 +573,7 @@
                         <div>
                             <div class="review-author-wrap">
                                 <span class="review-author">Ильназ</span>
-                                <span class="review-date">11 ноября</span>
+                                <span class="review-date" data-days-ago="3"></span>
                             </div>
                             <div class="review-service">Замена компрессора</div>
                         </div>
@@ -585,7 +585,7 @@
                         <div>
                             <div class="review-author-wrap">
                                 <span class="review-author">Гульнара</span>
-                                <span class="review-date">3 ноября</span>
+                                <span class="review-date" data-days-ago="4"></span>
                             </div>
                             <div class="review-service">Заправка фреоном</div>
                         </div>
@@ -745,6 +745,29 @@
             const scrollAmount = 340;
             carousel.scrollBy({ left: scrollAmount * direction, behavior: 'smooth' });
         }
+
+        function formatDaysAgo(days) {
+            if (days <= 0) return 'Сегодня';
+            if (days === 1) return 'Вчера';
+            if (days < 7) {
+                const lastDigit = days % 10;
+                const word = (lastDigit === 1) ? 'день назад' : (lastDigit >= 2 && lastDigit <= 4) ? 'дня назад' : 'дней назад';
+                return `${days} ${word}`;
+            }
+            const weeks = Math.round(days / 7);
+            if (weeks < 5) {
+                return weeks === 1 ? 'Неделю назад' : `${weeks} ${weeks < 5 ? 'недели назад' : 'недель назад'}`;
+            }
+            const months = Math.round(days / 30);
+            const lastDigit = months % 10;
+            const word = (months === 1) ? 'месяц назад' : (lastDigit >= 2 && lastDigit <= 4 && months < 11) ? 'месяца назад' : 'месяцев назад';
+            return `${months} ${word}`;
+        }
+
+        document.querySelectorAll('.review-date[data-days-ago]').forEach(function(el) {
+            const days = parseInt(el.getAttribute('data-days-ago'), 10);
+            el.textContent = formatDaysAgo(days);
+        });
 
         function submitOrderForm(event) {
             event.preventDefault();
